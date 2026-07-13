@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuardian X",
+  "description": "A comprehensive cybersecurity suite with intelligent scans, phishing detector, threat intelligence, and user history analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
